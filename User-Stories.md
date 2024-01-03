@@ -68,7 +68,25 @@
 ### Deleting A Product
 
 * As a logged in user, I want to be able to delete my products by clicking on "End listing" on an item listed under the '/selling' page.
-  * When I'm on the `/`, `/questions/:id`, or `/users/:id/questions` pages:
+  * When I'm on the `/products/:id` page:
     * I can click "Delete" to permanently delete a question I have posted.
       * So that if I have found the answer on my own, I can easily remove it.
+
+
+## Shopping Cart:
+
+### Adding a Product:
+* As a logged in user, I want to be able to add a product to my shopping cart by clicking on "Add to cart" on the product details page.
+  * When I'm on the `/products/:id` page:
+     * I can click "Add to cart" to add the product to my shopping cart
+     * So that I can view the my items listed on the `/cart` page.
+
+### Editing Product Quantity:
+* As a logged in user, I want to be able to change the quantity of products I would like to buy.
+  * When I'm on the `/cart` page:
+    * I can click change the quantity of a specific product.
+    * So that I can change my decision about what I'm going to buy.
+
+### Deleting a Product:
+
 
