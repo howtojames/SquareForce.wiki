@@ -85,8 +85,12 @@
 * As a logged in user, I want to be able to change the quantity of products I would like to buy.
   * When I'm on the `/cart` page:
     * I can click change the quantity of a specific product.
-    * So that I can change my decision about what I'm going to buy.
+    * So that I can change my change the quantity of the item before checking out.
 
 ### Deleting a Product:
+* As a logged in user, I want to be able to remove a specific product from my shopping cart.
+  * When I'm on the `/cart` page: 
+    * I can click on "Remove" to remove an item from my shopping cart.
+    * So that I can finalize my decisions before continuing to shop or checking out.
 
 
