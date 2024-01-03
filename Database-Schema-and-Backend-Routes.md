@@ -5,8 +5,8 @@
 
 ##Backend Routes
 
-###Users
-GET /api/users/
+### Users
+<mark>GET /api/users/</mark>
 *Returns the information for all users
 
 
@@ -14,7 +14,7 @@ GET /api/users/:id
 *Returns the information for one user
 
 
-###Sessions
+### Sessions
 GET /api/auth/
 *Returns the information for the logged in user
 
