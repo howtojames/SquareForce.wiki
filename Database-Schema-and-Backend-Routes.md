@@ -57,21 +57,21 @@
 
 ### Cart Products
 
-GET /api/users/CartProducts
+`GET /api/users/CartProducts`
 
 * Returns the all Products in a logged-in user's Shopping Cart
 
-POST /api/users/CartProducts
+`POST /api/users/CartProducts`
 
 * Adds a new Product to the Shopping Cart
 
-PUT /api/users/CartProducts
+`PUT /api/users/CartProducts`
 
-* Edit the quantity of a Product in a logged-in user's cart
+* Edit the quantity of a Product in a logged-in user's Shopping Cart
 
-DELETE /api/users/CartProducts
+`DELETE /api/users/CartProducts`
 
-* Delete an existing Cart product detail for the from the logged in user.
+* Delete an existing Product form the from the logged in user's Shopping Cart.
 
 
 
