@@ -75,6 +75,13 @@
 
 ## Shopping Cart:
 
+### Viewing Shopping Cart:
+* As a logged in user, I want to be able to view a list of products I have added to my shopping cart.
+  * When I'm on the `/cart` page:
+     * I can see a list of products/items I have added to my shopping cart.
+     * So that I can make changes to my current shopping cart before doing something else.
+
+
 ### Adding a Product:
 * As a logged in user, I want to be able to add a product to my shopping cart by clicking on "Add to cart" on the product details page.
   * When I'm on the `/products/:id` page:
