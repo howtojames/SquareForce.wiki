@@ -33,3 +33,50 @@
 
 * Logs out a user
 
+
+### Products
+`GET /api/Products/`
+
+* Returns the information for all Products, for users and non-users
+
+`GET /api/users/Products`
+
+* Returns the information for all Products a user is selling
+
+`POST /api/users/Products`
+
+* Creates a new product for the from the logged in user.
+
+`PUT /api/users/Products`
+
+* Edit a existing product detail for the from the logged in user.
+
+`DELETE /api/users/Products`
+
+* Delete a existing product detail for the from the logged in user.
+
+### Cart Products
+
+GET /api/users/CartProducts
+
+* Returns the all Products in a logged-in user's Shopping Cart
+
+POST /api/users/CartProducts
+
+* Adds a new Product to the Shopping Cart
+
+PUT /api/users/CartProducts
+
+* Edit the quantity of a Product in a logged-in user's cart
+
+DELETE /api/users/CartProducts
+
+* Delete an existing Cart product detail for the from the logged in user.
+
+
+
+
+
+
+
+
