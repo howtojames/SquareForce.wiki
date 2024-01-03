@@ -5,7 +5,7 @@
 ### Sign Up
 
 * As an unregistered and unauthorized user, I want to be able to sign up for the website via a sign-up form.
-  * When I'm on the `/signup` page:
+  * When I'm on the `/` page:
     * I would like to be able to enter my email, username, and preferred password on a clearly laid out form.
     * I would like the website to log me in upon successful completion of the sign-up form.
       * So that I can seamlessly access the site's functionality
@@ -38,40 +38,36 @@
     * I can log out of my account and be redirected to a page displaying recent FauxTweets.
       * So that I can easily log out to keep my information secure.
 
-## Questions
+## Products
 
-### Create Questions
+### Create Product
 
-* As a logged in user, I want to be able to post new Questions. 
-   * When I'm on the home (`/`) page:
-      * I can click on the add questions button create a coding related question.
-      * So that I can share my question on the forum for other users to respond to.
+* As a logged in user, I want to be able to post a new product.
+   * When I'm the home (`/`) page:
+      * I can click on the "Sell" button that will direct me to a page to post a product. 
+      * This is so that I can list my product to the general public. 
 
-### Viewing Questions
+### Viewing Products
 
-* As a logged in _or_ logged out user, I want to be able to view a selection of the most recent questions.
+* As a logged in _or_ logged out user, I want to view a selection of the most recent products.
    * When I'm on the home(`/`) page:
-     * I can view questions posted in the order of most recent first.
-      * So that I can read the recent questions that may interest me.
+     * I can view a list of products being that are on the website.
+      * This is so that I can browse through a selection of products I would can buy.
 
-* As a logged in _or_ logged out user, I want to be able to view a specific question.
-   * When I'm on the `/questions/:id` page:
-      * I can view the content of the question.
+* As a logged in _or_ logged out user, I want to be able to view a specific product on the product page.
+   * When I'm on the `/product/:id` page:
+      * I can view the details of the specific product.
 
-* As a logged in user I want to be able to see a list of all of the questions I have created.
-   * When I am on the `/questions/current` page:
-     * I can view all of the questions that I have created.
+### Revising Product Details
 
-### Updating Questions
+* As a logged in user, I want to be able to revise a product's details 
+  * When I'm on the `/selling` page:
+    * I can click "Revise" to make changes to the product I have posted
+      * So it can take me to a separate page so I can edit my listing.
 
-* As a logged in user, I want to be able to edit my questions by clicking an Edit button associated with the question anywhere that the question appears.
-  * When I'm on the `/`, `/questions/:id`, or `/questions/current` pages:
-    * I can click "Edit" to make permanent changes to questions I have posted.
-      * So that I can fix any errors or reword any of my questions. 
+### Deleting A Product
 
-### Deleting Questions
-
-* As a logged in user, I want to be able to delete my questions by clicking a Delete button associated with the question anywhere that question appears.
+* As a logged in user, I want to be able to delete my products by clicking on "End listing" on an item listed under the '/selling' page.
   * When I'm on the `/`, `/questions/:id`, or `/users/:id/questions` pages:
     * I can click "Delete" to permanently delete a question I have posted.
       * So that if I have found the answer on my own, I can easily remove it.
