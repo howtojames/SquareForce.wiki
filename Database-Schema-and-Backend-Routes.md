@@ -6,11 +6,11 @@
 ##Backend Routes
 
 ### Users
-<mark>GET /api/users/</mark>
+*GET /api/users/</mark>
 *Returns the information for all users
 
 
-GET /api/users/:id
+*GET /api/users/:id
 *Returns the information for one user
 
 
