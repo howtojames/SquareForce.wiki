@@ -24,7 +24,7 @@ SquareForce is an e-commerce platform designed to connect buyers and sellers. It
 
 ### 6. Production README
 * Description of the app.
-* How to setup the app/
+* How to setup the app.
 * Technologies used. 
 * Link to live site.
 * Link for Wiki docs.
