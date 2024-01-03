@@ -11,5 +11,10 @@ SquareForce is an e-commerce platform designed to connect buyers and sellers. It
 * Both users and non-users can see a product details page.
 * For logged-in users, they create, update and delete a product listing.
 
-### 3. 
+### 3. Shopping Cart
+* Users can add and delete a product in their shopping cart.
+* Users can update the product quantity in their shopping cart.
+
+
+### 4. 
 
