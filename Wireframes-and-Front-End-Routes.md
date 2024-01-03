@@ -24,7 +24,7 @@
 `GET /users/:id/watchlist`
 
 ### Create Product Page
-`GET /users/product/new`
+`GET /users/products/new`
 
 
 
