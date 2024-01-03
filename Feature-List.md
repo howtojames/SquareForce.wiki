@@ -15,6 +15,21 @@ SquareForce is an e-commerce platform designed to connect buyers and sellers. It
 * Users can add and delete a product in their shopping cart.
 * Users can update the product quantity in their shopping cart.
 
+### 4. Reviews
+* Users that purchased an product can post, edit and delete their review on that product.
 
-### 4. 
+### 5. Watchlist
+* Users can post, edit and delete their a product on their watchlist.
 
+
+### 6. Production README
+* Description of the app.
+* How to setup the app/
+* Technologies used. 
+* Link to live site.
+* Link for Wiki docs.
+* Screenshots of the app.
+
+
+### Bonus Features
+Products can have the option to be actioned, and users can place bids on the product.
