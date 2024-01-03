@@ -2,4 +2,6 @@
 
 SquareForce is an e-commerce platform designed to connect buyers and sellers. It is both a consumer-to-consumer and both business-to-consumer online marketplace. 
 
-## 1. New account creation, log in, log out, and guest/demo login
+## 1. User signup, login, log out, demo user
+
+### Users can sign up, log in, and log out
