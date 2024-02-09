@@ -1,7 +1,6 @@
 ## Database Schema
 
-![Screenshot 2024-01-03 at 10 49 21 AM](https://github.com/howtojames/SquareForce/assets/97144248/893c9780-6fd2-4232-a8bb-23f8c9c85425)
-
+![database-schema](https://github.com/howtojames/SquareForce/assets/97144248/104a971a-d5c6-4cee-b4f9-87587acdd78e)
 
 ## Backend Routes
 
